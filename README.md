@@ -1,0 +1,1 @@
+# check.-warranty-checker-static-page
