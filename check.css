@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+body {
+    scroll-behavior: smooth;
+}
+
+.navbar-brand {
+    font-family: "Roboto";
+    font-weight: bold;
+
+}
+
+.nav_color {
+    background-color: transparent;
+    backdrop-filter: blur(20px);
+}
+
+.nav-link {
+    margin-left: 10px;
+    transition: all 0.5s ease-out 0s;
+
+}
+
+.nav-link:hover {
+
+    transform: translate(0px, -7px);
+    font-size: 18px;
+
+}
+
+.hero {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.background_hero {
+    background-color: white;
+    text-align: center;
+    height: 110vh;
+}
+
+.imagewarranty {
+    height: 300px;
+    width: 270px;
+
+}
+
+p {
+    color: grey;
+    font-weight: 20;
+    font-family: "Roboto";
+
+}
+
+#navitem1 {
+    color: black;
+}
+
+#navitem1:hover {
+    color: #0D6EFD;
+}
+
+#navitem2 {
+    color: black;
+}
+
+#navitem2:hover {
+    color: #0D6EFD;
+}
+
+#navitem3 {
+    color: black;
+}
+
+#navitem3:hover {
+    color: #0D6EFD;
+}
+
+#navitem4 {
+    color: black;
+}
+
+#navitem4:hover {
+    color: #0D6EFD;
+}
+
+.button {
+    height: 50px;
+    width: 200px;
+    padding: 10px;
+    border-radius: 25px;
+    transition: all 0.5s;
+
+}
+
+.button:hover {
+    height: 56px;
+    width: 210px;
+    box-shadow: 4px 4px 10px #0D6EFD;
+
+
+}
+
+
+
+.add {
+    background-color: #EFF4F8;
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+
+
+}
+
+.addbg {
+
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 2px 2px 5px grey;
+    transition: all 0.5s ease-out 0s;
+
+
+}
+
+.addbg:hover {
+    box-shadow: 4px 4px 10px #0D6EFD;
+    transform: translate(0, -13px);
+
+
+}
+
+label {
+    font-family: "Roboto";
+    font-weight: bold;
+    margin-top: 7px;
+    text-align: right;
+}
+
+.input {
+    border-style: solid;
+    border-width: 2px;
+    border-color: #EFF4F8;
+    border-radius: 4px;
+    padding: 5px;
+    width: 100%;
+
+}
+
+span:hover {
+    text-shadow: 2px 2px 40px #0D6EFD;
+}
+
+.savehead {
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.image {
+    height: 100px;
+    width: 100px;
+}
